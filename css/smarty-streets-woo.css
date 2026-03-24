@@ -1,0 +1,144 @@
+/**
+ * Smarty Streets Address Validation Modal Styles
+ */
+
+/* Modal overlay */
+.smarty-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Modal container */
+#smarty-address-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Modal content */
+.smarty-modal-content {
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+    position: relative;
+}
+
+/* Modal title */
+.smarty-modal-title {
+    font-size: 18px;
+    margin: 0 0 15px;
+    color: #333;
+    text-align: center;
+}
+
+/* Modal description */
+.smarty-modal-description {
+    font-size: 14px;
+    margin: 0 0 20px;
+    color: #666;
+    text-align: center;
+}
+
+/* Address options container */
+.smarty-address-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Address option */
+.smarty-address-option {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+/* Address option title */
+.smarty-address-option h4 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: #333;
+    font-weight: normal;
+}
+
+/* Address lines */
+.smarty-address-line {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* Recommended address container */
+.smarty-address-recommended {
+    font-weight: bold;
+}
+
+/* Modal actions */
+.smarty-modal-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Buttons */
+.smarty-modal-actions button {
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+/* Primary button */
+.smarty-use-recommended {
+    background-color: #ff7d1e;
+    color: white;
+}
+
+.smarty-use-recommended:hover {
+    background-color: #e06a14;
+}
+
+/* Secondary button */
+.smarty-use-original {
+    background-color: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.smarty-use-original:hover {
+    background-color: #eaeaea;
+}
+
+/* Body class when modal is open */
+body.smarty-modal-open {
+    overflow: hidden;
+}
+
+/* Responsive styles */
+@media (min-width: 768px) {
+    .smarty-address-options {
+        flex-direction: row;
+    }
+
+    .smarty-address-option {
+        flex: 1;
+    }
+}
